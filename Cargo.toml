@@ -1,0 +1,23 @@
+[workspace]
+resolver = "3"
+members = ["crates/geom"]
+
+[workspace.package]
+version = "0.21.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/ibnmolok05-code/cadcraft-geom"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive", "rc"] }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+cognitive_complexity = "deny"
+too_many_arguments = "deny"
+wildcard_imports = "deny"
+dbg_macro = "warn"
+todo = "warn"
+type_complexity = "allow"
